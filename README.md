@@ -15,7 +15,6 @@ Each registered user can access only their own medicine records through JWT-base
 <img width="659" height="913" alt="Screenshot 2026-12-22 204449" src="https://github.com/user-attachments/assets/9e0f1aa1-d96f-4223-85ef-3ecb65fe5f54" />
 
 ### Register
-<img width="691" height="921" alt="Screenshot 2026-12-22 204536" src="https://github.com/user-attachments/assets/6c07da55-16c6-4bca-a731-93c8f8a7d721" />
 <img width="628" height="919" alt="Screenshot 2026-12-22 204621" src="https://github.com/user-attachments/assets/d9134c92-1e2d-4f07-b107-364f09df79a3" />
 
 ### STATUS: Upcoming, Missed, Completed, Today Schedule
